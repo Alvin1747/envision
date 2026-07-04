@@ -865,3 +865,11 @@ OrchestratorAgent
 - 已将 Stage E/E3/E3.5 历史构建、真实运行、接受和 final Advisor 生成脚本移动到 `scripts/archive_stage_e/`；主 `scripts/` 保留 API 启动、E4 seed、F 导入/计算、通用校验和 P0 基础构建脚本。
 - 已同步修正归档脚本与历史测试的 import 路径，保留阶段复现能力。
 - 本步骤未调用 LLM，未修改 Stage E accepted artifacts、final Advisor corrected 输出或 E4 SQLite 当前 P0 数据。
+
+## 2026-07-04 P0 project closure statement
+
+- 已新增 `docs/P0项目结项说明.md`，明确当前可结项口径为“固定报告 ESG 披露证据核验与人工复核工作台”。
+- 结项说明覆盖 P0 已纳入能力、未纳入能力、可演示流程、1+4 Agents 架构体现、验收证据、风险限制和 P1/P2 后续方向。
+- 已同步更新 `docs/ESG项目全生命周期实施计划.md`，将早期“上传报告到导出复核结果”的理想链路改为当前 fixed-report artifact-backed P0 验收口径。
+- 明确上传/解析报告页只作为单文件语料解析验证入口，不触发完整 143 条 GRI 核验。
+- 本步骤未调用 LLM，未修改 Stage E accepted artifacts、final Advisor corrected 输出或 E4 SQLite 当前 P0 数据。
